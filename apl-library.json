@@ -1,0 +1,20 @@
+{
+  "name": "aws_embedded_metrics",
+  "package": "aws-embedded-metrics",
+  "version": "1.0.0",
+  "title": "مكتبة aws_embedded_metrics — مكتبة aws_embedded_metrics للغة APL للغة APL",
+  "description": "مكتبة aws_embedded_metrics للغة APL. كلمات عربية للغة APL تلف حزمة aws_embedded_metrics.",
+  "entry": "aws_embedded_metrics_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aws-embedded-metrics"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aws_embedded_metrics"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aws_embedded_metrics"
+}
